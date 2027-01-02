@@ -24,5 +24,4 @@ I'm Tianrun Zhao, a PhD student in Computer Science at Stony Brook University. I
 
 ## Publications
 
-**Formalizing CHSH Rigidity in Lean 4**  
-Tianrun Zhao et al. &mdash; [arXiv:2604.03884](https://arxiv.org/abs/2604.03884), April 2026
+{% include publications.html %}

@@ -1,0 +1,8 @@
+{% for pub in site.data.publications %}
+<p>
+  <strong>{{ pub.title | escape | replace: '*', '<sup>*</sup>' }}</strong><br>
+  {{ pub.authors | escape }}<br>
+  <a href="https://arxiv.org/abs/{{ pub.arxiv }}">arXiv:{{ pub.arxiv }}</a> ·
+  <a href="https://arxiv.org/pdf/{{ pub.arxiv }}" aria-label="PDF of {{ pub.title | escape }}">PDF</a> · {{ pub.date }}
+</p>
+{% endfor %}

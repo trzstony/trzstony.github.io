@@ -1,1 +1,19 @@
-[]
+- title: "LIN-MIP* = RE"
+  authors: "Honghao Fu, Nengkun Yu, Xingjian Zhang, and Tianrun Zhao"
+  date: "December 2026"
+  arxiv: "2612.47621"
+
+- title: "Quantum Soundness of a Total-Degree Line-versus-Point Test"
+  authors: "Honghao Fu, Nengkun Yu, and Tianrun Zhao"
+  date: "September 2026"
+  arxiv: "2609.27129"
+
+- title: "The Low-Individual-Degree Test Without the Diagonal-Lines Test Is Not Quantum-Sound"
+  authors: "Honghao Fu, Nengkun Yu, and Tianrun Zhao"
+  date: "September 2026"
+  arxiv: "2609.12346"
+
+- title: "Formalizing CHSH Rigidity in Lean 4"
+  authors: "Tianrun Zhao and Nengkun Yu"
+  date: "April 2026"
+  arxiv: "2604.03884"
