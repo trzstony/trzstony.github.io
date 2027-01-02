@@ -6,7 +6,7 @@ permalink: /slides/youtube/huffman/
 
 Animated slides explaining prefix-free codes, binary trees, and why Huffman coding minimizes the average number of bits per symbol.
 
-[Watch the video on YouTube](https://www.youtube.com/watch?v=Lh1FptTHURA).
+[Watch the video on YouTube](https://www.youtube.com/watch?v=5xDB1O7Sg_A).
 
 <div class="slide-deck">
   <iframe
